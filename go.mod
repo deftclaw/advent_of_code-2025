@@ -1,0 +1,11 @@
+module advent_of_code-2025
+
+go 1.25.4
+
+require (
+	"d01" v0.0.1
+)
+
+replace (
+	"d01" => ./d01
+)
