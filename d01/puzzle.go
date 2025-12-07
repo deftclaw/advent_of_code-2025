@@ -23,12 +23,12 @@ func Puzzle1(list []string) (counter int64) {
 		case 76:
 			passes, new = move(moveLeft, dist, current) 
 
-			fmt.Println("move left", dist, "to", new)
+			// fmt.Println("move left", dist, "to", new)
 			if new > current && current != 0 { passes += 1  }
 		case 82:
 			passes, new = move(moveRight, dist, current)  
 
-			fmt.Println("move right", dist, "to", new)
+			// fmt.Println("move right", dist, "to", new)
 			if new < current && new != 0 { passes += 1 }
 		default:
 				fmt.Println("Invalid input:", line)
@@ -38,7 +38,7 @@ func Puzzle1(list []string) (counter int64) {
 
 		if new == 0 {
 			counter += 1
-			fmt.Println("---------- COUNT == 0:", counter, "-----------")
+			// fmt.Println("---------- COUNT == 0:", counter, "-----------")
 		}
 
 		current = new

@@ -21,3 +21,7 @@ func readLines(file string) (result []string, err error) {
 
 	return
 }
+
+func delimComma(line string) []string {
+	return strings.Split(line, ",");
+}
